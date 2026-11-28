@@ -4,6 +4,18 @@
 
 ---
 
+## Screenshots
+
+### Dashboard Utama — KPI & Tren Food Waste
+![Dashboard KPI dan Tren Food Waste](docs/screenshot-01-dashboard.png)
+> Tampilan dark mode: KPI cards (Total Waste, Kerugian Finansial, Waste Rate, Potensi Pemulihan), tren harian dengan moving average 7 hari, dan donut chart distribusi penyebab food waste. Filter sidebar aktif dengan semua outlet dan kategori dipilih.
+
+### Visualisasi Outlet, Kategori & Top 10 Kerugian
+![Bar Chart Outlet, Kategori, dan Top 10 Makanan](docs/screenshot-02-charts.png)
+> Bar chart horizontal food waste per outlet dan per kategori makanan, diikuti Top 10 makanan dengan kerugian finansial terbesar. Ikan Bakar dan Daging Sapi (Lauk Hewani) mendominasi kerugian.
+
+---
+
 ## Deskripsi
 
 FoodRescue AI adalah aplikasi web berbasis **Streamlit** yang membantu pengelola restoran, kantin, dan kafe dalam:
@@ -26,6 +38,9 @@ FoodRescue-AI/
 ├── agent.py                # Rule-based analysis agent
 ├── data/
 │   └── food_waste.csv      # Dataset yang dihasilkan (500 baris)
+├── docs/
+│   ├── screenshot-01-dashboard.png   # Screenshot KPI & Tren
+│   └── screenshot-02-charts.png      # Screenshot Outlet, Kategori & Top 10
 ├── requirements.txt        # Dependensi Python
 ├── README.md               # Dokumentasi ini
 └── .gitignore
